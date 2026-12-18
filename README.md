@@ -2,7 +2,7 @@
 
 ## 仓库介绍
 
-本仓库为「WorkBuddy 中文使用指南」的中文资料镜像，收录 老手村 官网相关文章 27 篇（教程与指南 27 篇），统一整理为 Markdown。每篇文章都保留官网原文链接，可在线阅读，也可 `git clone` 到本地，用于检索、离线阅读或交给 AI 工具做学习总结；内容持续跟随官网更新。
+本仓库为「WorkBuddy 中文使用指南」的中文资料镜像，收录 老手村 官网相关文章 28 篇（教程与指南 28 篇），统一整理为 Markdown。每篇文章都保留官网原文链接，可在线阅读，也可 `git clone` 到本地，用于检索、离线阅读或交给 AI 工具做学习总结；内容持续跟随官网更新。
 
 ## WorkBuddy介绍
 
@@ -18,6 +18,8 @@ WorkBuddy 是腾讯云 CodeBuddy 团队基于 OpenClaw 开源生态打造的全�
 
 ## WorkBuddy教程与指南
 
+- [WorkBuddy 这两个功能藏得有点深，但值得开](https://www.sz003.com/codexdt/2831) · [📄 仓库内阅读](docs/2831-WorkBuddy这两个功能藏得有点深，但值得开.md)
+- [WorkBuddy 必装的 8 个技能：4 个改造助手，剩下 4 个替你干活](https://www.laoshoucun.com/jineng/3251) · [📄 仓库内阅读](docs/3251-WorkBuddy必装的8个技能：4个改造助手，剩下4个替你干活.md)
 - [WorkBuddy第一个任务：从登录到出结果，新手照做就行](https://www.laoshoucun.com/jiaocheng/2972) · [📄 仓库内阅读](docs/2972-WorkBuddy第一个任务：从登录到出结果，新手照做就行.md)
 - [WorkBuddy Mac安装教程：苹果电脑怎么装](https://www.laoshoucun.com/jiaocheng/2971) · [📄 仓库内阅读](docs/2971-WorkBuddyMac安装教程：苹果电脑怎么装.md)
 - [WorkBuddy Windows安装教程：从下载到登录，四步装好](https://www.laoshoucun.com/jiaocheng/2970) · [📄 仓库内阅读](docs/2970-WorkBuddyWindows安装教程：从下载到登录，四步装好.md)
